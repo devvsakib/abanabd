@@ -91,27 +91,6 @@
         Something pure and delicious is on its way. At <span class="text-[#f6f4ee] font-medium">Abana</span>, we bring you thoughtfully sourced, wholesome food crafted with honesty, care, and timeless tradition.
       </p>
 
-      <div class="max-w-lg mx-auto mb-10">
-        <div class="relative p-[1px] rounded-2xl bg-gradient-to-r from-[#d4af37]/20 via-[#d4af37]/60 to-[#d4af37]/20">
-          <form id="notifyForm" class="bg-[#0a3529]/90 backdrop-blur-md rounded-2xl p-2 flex flex-col sm:flex-row gap-2">
-            <input
-              type="email"
-              id="emailInput"
-              required
-              placeholder="Enter your email for early access..."
-              class="flex-1 bg-transparent px-4 py-3 text-sm text-[#f6f4ee] placeholder-[#b8c9c2]/70 focus:outline-none"
-            />
-            <button
-              type="submit"
-              class="btn-gold px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-200 cursor-pointer shrink-0"
-            >
-              Notify Me
-            </button>
-          </form>
-        </div>
-        <p id="formMessage" class="hidden mt-3 text-xs text-[#e6cc75]"></p>
-      </div>
-
       <div class="grid grid-cols-3 gap-3 sm:gap-5 max-w-md mx-auto">
         <div class="rounded-xl border border-[#d4af37]/25 bg-[#0a3529]/50 backdrop-blur-sm px-3 py-4">
           <div class="font-serif-islamic text-lg sm:text-xl text-[#e6cc75]">100%</div>
@@ -151,20 +130,6 @@
     <a href="#" class="hover:text-[#e6cc75] transition-colors">WhatsApp</a>
   </div>
 </footer>
-  <script>
-    const form = document.getElementById('notifyForm');
-    const emailInput = document.getElementById('emailInput');
-    const formMessage = document.getElementById('formMessage');
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      const email = emailInput.value.trim();
-      if (!email) return;
-      formMessage.textContent = `JazakAllahu Khairan! We will notify ${email} when Abana launches.`;
-      formMessage.classList.remove('hidden');
-      emailInput.value = '';
-    });
-  </script>
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
