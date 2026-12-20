@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abana — Pure & Halal Goodness | Coming Soon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --brand-bg: #05231b;
+      --brand-surface: #0a3529;
+      --brand-gold: #d4af37;
+      --brand-gold-soft: #e6cc75;
+      --brand-text: #f6f4ee;
+      --brand-muted: #b8c9c2;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--brand-bg);
+      color: var(--brand-text);
+    }
+
+    .font-serif-islamic {
+      font-family: 'Amiri', serif;
+    }
+
+    .islamic-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d4af37' stroke-width='0.6' stroke-opacity='0.14'%3E%3Cpath d='M40 0L50 30L80 40L50 50L40 80L30 50L0 40L30 30Z'/%3E%3Cpath d='M40 12L46 34L68 40L46 46L40 68L34 46L12 40L34 34Z'/%3E%3Ccircle cx='40' cy='40' r='8'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #f3e2a2 0%, #d4af37 50%, #b38f24 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #e0c15a 0%, #c9a227 100%);
+      color: #041c15;
+    }
+
+    .btn-gold:hover {
+      background: linear-gradient(135deg, #ebd27b 0%, #d4af37 100%);
+    }
+  </style>
+</head>
+<body class="min-h-screen relative overflow-x-hidden flex flex-col justify-between islamic-pattern">
+  <div class="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_top,_rgba(212,175,55,0.12),_transparent_55%)]"></div>
+  <div class="pointer-events-none fixed inset-0 bg-gradient-to-b from-transparent via-[#05231b]/70 to-[#031812]"></div>
+
+  <header class="relative z-10 w-full max-w-6xl mx-auto px-6 py-7 flex items-center justify-between">
+    <a href="http://abanabd.com/" class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-full border border-[#d4af37]/60 flex items-center justify-center bg-[#0a3529]/80">
+        <svg class="w-5 h-5 text-[#d4af37]" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L14.8 8.2L21 11L14.8 13.8L12 20L9.2 13.8L3 11L9.2 8.2L12 2Z" />
+        </svg>
+      </div>
+      <div class="leading-tight">
+        <span class="block font-serif-islamic text-2xl font-bold tracking-wider gold-gradient-text">ABANA</span>
+        <span class="block text-[10px] tracking-[0.28em] uppercase text-[#b8c9c2]">Pure &amp; Wholesome</span>
+      </div>
+    </a>
+
+    <div class="hidden sm:flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#d4af37]/30 bg-[#0a3529]/60 backdrop-blur-sm">
+      <span class="w-2 h-2 rounded-full bg-[#d4af37] animate-pulse"></span>
+      <span class="text-xs tracking-widest uppercase text-[#e6cc75]">Launching Soon</span>
+    </div>
+  </header>
+
+  <main class="relative z-10 flex-1 flex items-center justify-center px-6 py-10">
+    <div class="w-full max-w-3xl text-center">
+      <p class="font-serif-islamic text-xl sm:text-2xl text-[#e6cc75]/90 mb-5 tracking-wide">
+        بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
+      </p>
+
+      <div class="inline-flex items-center gap-3 mb-6">
+        <span class="h-px w-8 bg-[#d4af37]/50"></span>
+        <span class="text-xs sm:text-sm uppercase tracking-[0.3em] text-[#b8c9c2]">Halal &bull; Natural &bull; Authentic</span>
+        <span class="h-px w-8 bg-[#d4af37]/50"></span>
+      </div>
+
+      <h1 class="font-serif-islamic text-4xl sm:text-6xl md:text-7xl font-bold leading-tight mb-6">
+        Nourishment Rooted in <span class="gold-gradient-text italic">Barakah</span>
+      </h1>
+
+      <p class="max-w-xl mx-auto text-sm sm:text-base text-[#b8c9c2] leading-relaxed mb-10">
+        Something pure and delicious is on its way. At <span class="text-[#f6f4ee] font-medium">Abana</span>, we bring you thoughtfully sourced, wholesome food crafted with honesty, care, and timeless tradition.
+      </p>
+
+      <div class="max-w-lg mx-auto mb-10">
+        <div class="relative p-[1px] rounded-2xl bg-gradient-to-r from-[#d4af37]/20 via-[#d4af37]/60 to-[#d4af37]/20">
+          <form id="notifyForm" class="bg-[#0a3529]/90 backdrop-blur-md rounded-2xl p-2 flex flex-col sm:flex-row gap-2">
+            <input
+              type="email"
+              id="emailInput"
+              required
+              placeholder="Enter your email for early access..."
+              class="flex-1 bg-transparent px-4 py-3 text-sm text-[#f6f4ee] placeholder-[#b8c9c2]/70 focus:outline-none"
+            />
+            <button
+              type="submit"
+              class="btn-gold px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-200 cursor-pointer shrink-0"
+            >
+              Notify Me
+            </button>
+          </form>
+        </div>
+        <p id="formMessage" class="hidden mt-3 text-xs text-[#e6cc75]"></p>
+      </div>
+
+      <div class="grid grid-cols-3 gap-3 sm:gap-5 max-w-md mx-auto">
+        <div class="rounded-xl border border-[#d4af37]/25 bg-[#0a3529]/50 backdrop-blur-sm px-3 py-4">
+          <div class="font-serif-islamic text-lg sm:text-xl text-[#e6cc75]">100%</div>
+          <div class="text-[11px] uppercase tracking-wider text-[#b8c9c2] mt-1">Halal &amp; Pure</div>
+        </div>
+        <div class="rounded-xl border border-[#d4af37]/25 bg-[#0a3529]/50 backdrop-blur-sm px-3 py-4">
+          <div class="font-serif-islamic text-lg sm:text-xl text-[#e6cc75]">Fresh</div>
+          <div class="text-[11px] uppercase tracking-wider text-[#b8c9c2] mt-1">Handpicked</div>
+        </div>
+        <div class="rounded-xl border border-[#d4af37]/25 bg-[#0a3529]/50 backdrop-blur-sm px-3 py-4">
+          <div class="font-serif-islamic text-lg sm:text-xl text-[#e6cc75]">Trust</div>
+          <div class="text-[11px] uppercase tracking-wider text-[#b8c9c2] mt-1">Quality First</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="relative z-10 w-full max-w-6xl mx-auto px-6 py-6 border-t border-[#d4af37]/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#b8c9c2]">
+    <p>&copy; 2026 <span class="text-[#f6f4ee]">Abana</span> (abanabd.com). All rights reserved.</p>
+    <div class="flex items-center gap-5">
+      <a href="mailto:info@abanabd.com" class="hover:text-[#e6cc75] transition-colors">info@abanabd.com</a>
+      <span class="text-[#d4af37]/40">|</span>
+      <a href="#" class="hover:text-[#e6cc75] transition-colors">Facebook</a>
+      <a href="#" class="hover:text-[#e6cc75] transition-colors">Instagram</a>
+      <a href="#" class="hover:text-[#e6cc75] transition-colors">WhatsApp</a>
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById('notifyForm');
+    const emailInput = document.getElementById('emailInput');
+    const formMessage = document.getElementById('formMessage');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const email = emailInput.value.trim();
+      if (!email) return;
+      formMessage.textContent = `JazakAllahu Khairan! We will notify ${email} when Abana launches.`;
+      formMessage.classList.remove('hidden');
+      emailInput.value = '';
+    });
+  </script>
+</body>
+</html>
